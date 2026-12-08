@@ -1,15 +1,21 @@
 # A list of all projects
 
+## Project Q4 2026
+
+| Student name | link to Github repository |
+| ------------ | ------------------------- |
+
+
 ## Projects Q2 2026
 
-| Contributor names | link to Github repository                                |
-| ----------------- | -------------------------------------------------------- |
-| Antonio Silveira  | https://github.com/agferb/BSM2_sewer_system_pipeline.git |
-| Carolien Vlieghe  | https://github.com/carolienv/hla-typing-nextflow         |
-| Tom Moerkerke     | https://github.com/TOMVFS/nextflow_cedocs                |
-| Matilde Sanches, Lotte Pohl     | https://github.com/lottepohl/RDA_microcredential_nextflow_project    |
-| Lotte Pohl        | https://github.com/lottepohl/RDA_nextflow_ATdetectionfilter    |
-| Matilde Sanches  | https://github.com/MatSanches/MultiGeneEditingAnalysis.git  |
+| link to Github repository                                |
+| -------------------------------------------------------- |
+| https://github.com/agferb/BSM2_sewer_system_pipeline.git |
+| https://github.com/carolienv/hla-typing-nextflow         |
+| https://github.com/TOMVFS/nextflow_cedocs                |
+| https://github.com/lottepohl/RDA_microcredential_nextflow_project    |
+| https://github.com/lottepohl/RDA_nextflow_ATdetectionfilter    |
+| https://github.com/MatSanches/MultiGeneEditingAnalysis.git  |
 
 ## Projects Q4 2025
 
