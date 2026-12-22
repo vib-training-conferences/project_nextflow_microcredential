@@ -4,7 +4,7 @@
 
 | Student name | link to Github repository |
 | ------------ | ------------------------- |
-
+Thomas Michiels | https://github.com/Thomas-Michiels/wgs-variant-calling-nf |
 
 ## Projects Q2 2026
 
